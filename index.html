@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Éclat de Verre - Bijoux Féminins Élégants</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .title-font {
+            font-family: 'Playfair Display', serif;
+        }
+        .hero-image {
+            background-image: linear-gradient(rgba(255, 240, 245, 0.7), rgba(255, 240, 245, 0.7)), url('http://static.photos/minimal/1200x630/42');
+            background-size: cover;
+            background-position: center;
+        }
+        .nav-link:hover {
+            color: #d4a373 !important;
+        }
+    </style>
+</head>
+<body class="bg-rose-50">
+    <!-- Sticky Navbar -->
+    <nav class="sticky top-0 z-50 bg-white bg-opacity-90 shadow-sm">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                    <i data-feather="diamond" class="text-amber-300 mr-2"></i>
+                    <span class="title-font text-xl text-amber-900">Éclat de Verre</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#" class="nav-link text-gray-700 hover:text-amber-600 transition duration-300">Accueil</a>
+                    <a href="#" class="nav-link text-gray-700 hover:text-amber-600 transition duration-300">À propos</a>
+                    <a href="#" class="nav-link text-gray-700 hover:text-amber-600 transition duration-300">Produits</a>
+                    <a href="#" class="nav-link text-gray-700 hover:text-amber-600 transition duration-300">Contact</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <i data-feather="shopping-bag" class="text-gray-700 hover:text-amber-600 cursor-pointer"></i>
+                    <i data-feather="menu" class="md:hidden text-gray-700 cursor-pointer"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-image min-h-screen flex items-center justify-center px-4">
+        <div class="text-center" data-aos="fade-up">
+            <h1 class="title-font text-4xl md:text-6xl text-amber-900 mb-6">L'Élégance du Verre</h1>
+            <p class="text-xl md:text-2xl text-gray-700 mb-8">Des créations uniques qui subliment votre féminité</p>
+            <button class="bg-amber-300 hover:bg-amber-400 text-amber-900 font-medium py-3 px-8 rounded-full transition duration-300 transform hover:scale-105 shadow-lg">
+                Découvrir nos bijoux
+            </button>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="title-font text-3xl text-center text-amber-900 mb-12" data-aos="fade-up">Nos Créations Étoiles</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div class="bg-rose-50 p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-64 bg-cover bg-center mb-4 rounded-t-lg" style="background-image: url('http://static.photos/minimal/640x360/1')"></div>
+                    <h3 class="title-font text-xl text-amber-800 mb-2">Collier Éclat</h3>
+                    <p class="text-gray-600 mb-4">Un collier en verre soufflé avec des reflets dorés</p>
+                    <div class="flex justify-between items-center">
+                        <span class="title-font text-amber-700">89€</span>
+                        <button class="bg-amber-200 hover:bg-amber-300 text-amber-800 px-4 py-2 rounded-full text-sm transition duration-300">
+                            Ajouter au panier
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="bg-rose-50 p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="h-64 bg-cover bg-center mb-4 rounded-t-lg" style="background-image: url('http://static.photos/minimal/640x360/2')"></div>
+                    <h3 class="title-font text-xl text-amber-800 mb-2">Bracelet Lumière</h3>
+                    <p class="text-gray-600 mb-4">Des perles de verre qui captent la lumière</p>
+                    <div class="flex justify-between items-center">
+                        <span class="title-font text-amber-700">65€</span>
+                        <button class="bg-amber-200 hover:bg-amber-300 text-amber-800 px-4 py-2 rounded-full text-sm transition duration-300">
+                            Ajouter au panier
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="bg-rose-50 p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="h-64 bg-cover bg-center mb-4 rounded-t-lg" style="background-image: url('http://static.photos/minimal/640x360/3')"></div>
+                    <h3 class="title-font text-xl text-amber-800 mb-2">Boucles d'Oreilles Nuage</h3>
+                    <p class="text-gray-600 mb-4">Des créations légères comme des nuages</p>
+                    <div class="flex justify-between items-center">
+                        <span class="title-font text-amber-700">72€</span>
+                        <button class="bg-amber-200 hover:bg-amber-300 text-amber-800 px-4 py-2 rounded-full text-sm transition duration-300">
+                            Ajouter au panier
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-16 bg-rose-100">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8" data-aos="fade-right">
+                    <div class="h-96 bg-cover bg-center rounded-lg shadow-md" style="background-image: url('http://static.photos/workspace/640x360/5')"></div>
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <h2 class="title-font text-3xl text-amber-900 mb-6">Notre Histoire</h2>
+                    <p class="text-gray-700 mb-4">Éclat de Verre est née de la passion pour les matières nobles et le travail artisanal. Chaque pièce est conçue avec soin dans notre atelier parisien.</p>
+                    <p class="text-gray-700 mb-6">Nous sélectionnons des verres de qualité exceptionnelle et les transformons en bijoux qui racontent une histoire, votre histoire.</p>
+                    <button class="border-2 border-amber-600 text-amber-600 hover:bg-amber-600 hover:text-white px-6 py-2 rounded-full transition duration-300">
+                        En savoir plus
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6 text-center" data-aos="fade-up">
+            <h2 class="title-font text-3xl text-amber-900 mb-4">Restez Connecté</h2>
+            <p class="text-gray-600 mb-8 max-w-2xl mx-auto">Abonnez-vous à notre newsletter pour recevoir nos dernières créations et offres exclusives.</p>
+            <div class="flex flex-col sm:flex-row justify-center max-w-md mx-auto">
+                <input type="email" placeholder="Votre email" class="px-4 py-3 mb-2 sm:mb-0 sm:mr-2 rounded-full border border-gray-300 focus:outline-none focus:ring-2 focus:ring-amber-300">
+                <button class="bg-amber-600 hover:bg-amber-700 text-white px-6 py-3 rounded-full transition duration-300">
+                    S'abonner
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-amber-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="title-font text-xl mb-4">Éclat de Verre</h3>
+                    <p class="text-amber-100">Des bijoux en verre uniques pour femmes élégantes.</p>
+                </div>
+                <div>
+                    <h4 class="title-font text-lg mb-4">Navigation</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-amber-100 hover:text-white transition duration-300">Accueil</a></li>
+                        <li><a href="#" class="text-amber-100 hover:text-white transition duration-300">À propos</a></li>
+                        <li><a href="#" class="text-amber-100 hover:text-white transition duration-300">Produits</a></li>
+                        <li><a href="#" class="text-amber-100 hover:text-white transition duration-300">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="title-font text-lg mb-4">Contact</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center"><i data-feather="mail" class="mr-2"></i> contact@eclatdeverre.com</li>
+                        <li class="flex items-center"><i data-feather="phone" class="mr-2"></i> +33 1 23 45 67 89</li>
+                        <li class="flex items-center"><i data-feather="map-pin" class="mr-2"></i> 12 Rue du Verre, Paris</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="title-font text-lg mb-4">Suivez-nous</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-amber-100 hover:text-white transition duration-300"><i data-feather="instagram"></i></a>
+                        <a href="#" class="text-amber-100 hover:text-white transition duration-300"><i data-feather="facebook"></i></a>
+                        <a href="#" class="text-amber-100 hover:text-white transition duration-300"><i data-feather="twitter"></i></a>
+                        <a href="#" class="text-amber-100 hover:text-white transition duration-300"><i data-feather="pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-amber-800 mt-8 pt-8 text-center text-amber-200">
+                <p>&copy; 2023 Éclat de Verre. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+    </script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
